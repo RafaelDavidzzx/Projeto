@@ -1,0 +1,17 @@
+﻿verificacao,valor
+linhas_base_tratada,91
+colunas_base_tratada,7
+idades_duplicadas,0
+missing_idade,0
+missing_qx_por_mil,0
+negativos_qx_por_mil,0
+negativos_dx,0
+negativos_lx,0
+negativos_Lx,0
+negativos_Tx,0
+negativos_ex,0
+quebras_ordenacao_idade,0
+qx_fora_intervalo_0_1,0
+px_fora_intervalo_0_1,0
+outliers_qx,13
+inconsistencias_qx_informado_vs_calculado,0

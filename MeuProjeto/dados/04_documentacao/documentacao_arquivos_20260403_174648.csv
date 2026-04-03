@@ -1,0 +1,16 @@
+﻿arquivo,camada,formato,descricao
+backup_original_20260403_174648.xlsx,bruto,xlsx,Cópia preservada do arquivo original
+tabua_tratada_20260403_174648.csv,tratado,csv,Base tratada em formato CSV
+tabua_tratada_20260403_174648.xlsx,tratado,xlsx,Base tratada em formato Excel
+metricas_atuariais_20260403_174648.csv,analitico,csv,Conjunto resumido de métricas atuariais derivadas
+metricas_atuariais_20260403_174648.xlsx,analitico,xlsx,Conjunto resumido de métricas atuariais derivadas
+base_analitica_completa_20260403_174648.csv,analitico,csv,Base analítica completa com métricas e flags
+base_analitica_completa_20260403_174648.xlsx,analitico,xlsx,Base analítica completa com métricas e flags
+relatorio_integridade_20260403_174648.csv,analitico,csv,Relatório de verificações de integridade
+relatorio_integridade_20260403_174648.xlsx,analitico,xlsx,Relatório de verificações de integridade
+schema_dados_20260403_174648.csv,documentacao,csv,Dicionário de dados em CSV
+schema_dados_20260403_174648.xlsx,documentacao,xlsx,Dicionário de dados em Excel
+arquitetura_adotada_20260403_174648.csv,documentacao,csv,Descrição formal da arquitetura adotada
+documentacao_arquivos_20260403_174648.csv,documentacao,csv,Manifesto/documentação dos arquivos produzidos
+metadados_base_20260403_174648.csv,documentacao,csv,Metadados da base original e do processamento
+diagrama_dados_20260403_174648.txt,documentacao,txt,Diagrama textual da arquitetura de dados

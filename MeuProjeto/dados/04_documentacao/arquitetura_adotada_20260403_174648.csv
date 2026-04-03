@@ -1,0 +1,10 @@
+﻿item,descricao
+modelo_armazenamento,Armazenamento em arquivos locais organizados por camadas
+camada_01_brutos,Preserva o arquivo-fonte original sem alterações
+camada_02_tratados,"Armazena base limpa, tipada, ordenada e padronizada"
+camada_03_analiticos,"Armazena métricas derivadas, relatórios e validações"
+camada_04_documentacao,"Armazena documentação da arquitetura, schema e manifestos"
+versionamento,Feito por timestamp no nome dos arquivos
+reprodutibilidade,Garantida por script programático e geração padronizada de saídas
+integridade,"Garantida por verificações de missing, duplicidade, limites lógicos e consistência"
+schema,"Documentado por dicionário de dados com tipo, camada e descrição"

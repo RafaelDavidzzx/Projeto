@@ -1,0 +1,13 @@
+﻿campo,valor
+nome_base,Tabua de mortalidade - ambos os sexos
+fonte_dados,Arquivo local em Excel fornecido para análise atuarial
+metodo_obtencao,Download/manual - arquivo .xlsx
+formato_original,XLSX
+formato_saida_tratado,CSV e XLSX
+formato_saida_analitico,CSV e XLSX
+data_hora_processamento,20260403_174648
+arquivo_entrada,ambos os sexos.xlsx
+linhas_base_tratada,91
+colunas_base_tratada,7
+idade_minima,0
+idade_maxima,90

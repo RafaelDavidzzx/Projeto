@@ -1,0 +1,23 @@
+
+ARQUITETURA DE DADOS ADOTADA
+
+dados/
+├── 01_brutos/
+│   └── backup_original_20260403_174648.xlsx
+├── 02_tratados/
+│   ├── tabua_tratada_20260403_174648.csv
+│   └── tabua_tratada_20260403_174648.xlsx
+├── 03_analiticos/
+│   ├── metricas_atuariais_20260403_174648.csv
+│   ├── metricas_atuariais_20260403_174648.xlsx
+│   ├── relatorio_integridade_20260403_174648.csv
+│   ├── relatorio_integridade_20260403_174648.xlsx
+│   ├── base_analitica_completa_20260403_174648.csv
+│   └── base_analitica_completa_20260403_174648.xlsx
+└── 04_documentacao/
+    ├── schema_dados_20260403_174648.csv
+    ├── schema_dados_20260403_174648.xlsx
+    ├── arquitetura_adotada_20260403_174648.csv
+    ├── documentacao_arquivos_20260403_174648.csv
+    ├── metadados_base_20260403_174648.csv
+    └── diagrama_dados_20260403_174648.txt

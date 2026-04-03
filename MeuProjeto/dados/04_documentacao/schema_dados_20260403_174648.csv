@@ -1,0 +1,20 @@
+﻿coluna,tipo,camada,descricao
+idade,int,tratado,Idade exata do indivíduo
+qx_por_mil,float,tratado,Probabilidade de morte entre x e x+1 expressa por mil
+dx,float,tratado,Número de mortes entre x e x+1
+lx,float,tratado,Número de sobreviventes na idade x
+Lx,float,tratado,Pessoas-anos vividos entre x e x+1
+Tx,float,tratado,Total de pessoas-anos vividos a partir da idade x
+ex,float,tratado,Esperança de vida completa na idade x
+qx,float,analitico,Probabilidade decimal de morte informada
+px,float,analitico,Probabilidade decimal de sobrevivência derivada de qx
+Sx,float,analitico,Função de sobrevivência acumulada S(x)=lx/l0
+qx_calc,float,analitico,Probabilidade de morte recalculada por dx/lx
+px_calc,float,analitico,Probabilidade de sobrevivência recalculada por 1-qx_calc
+dif_qx_informado_calc,float,analitico,Diferença entre qx informado e qx calculado
+inconsistencia_qx,bool,analitico,Indica divergência relevante entre qx informado e qx calculado
+outlier_qx,bool,analitico,Indica possível outlier em qx pelo método IQR
+prob_sobreviver_ate_90,float,analitico,Probabilidade de sobreviver da idade x até a idade 90
+prob_sobreviver_ate_90_percentual,float,analitico,Probabilidade de sobreviver até 90 anos em percentual
+morte_relativa,float,analitico,Risco relativo de morte em relação à média de qx
+risco_maior_que_dobro_media,bool,analitico,Indica idades com risco maior que o dobro da média
